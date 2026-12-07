@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Ramanagouda</title>
+  <meta name="description" content="Editorial notes and project stories by Ramanagouda B on hackathons, AI web development, and learning in public." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark" aria-label="Ramanagouda Home">
+        <span class="brand-glyph">R</span>
+        <span class="brand-name">ramanagouda</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html#about" class="nav-link">about</a>
+        <a href="index.html#experience" class="nav-link">experience</a>
+        <a href="index.html#portfolio" class="nav-link">portfolio</a>
+        <a href="index.html#skills" class="nav-link">skills</a>
+        <a href="blog.html" class="nav-link active">blog</a>
+        <a href="index.html#contact" class="nav-link">contact</a>
+      </nav>
+
+      <div class="header-socials" aria-label="Social Links">
+        <a href="https://github.com/reddychikkanalli-debug" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ramanagouda-b-3a4874389" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        </a>
+        <a href="mailto:reddychikkanalli@gmail.com" aria-label="Email Ramanagouda" title="Email">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="index.html#about" class="mobile-nav-link">about</a>
+      <a href="index.html#experience" class="mobile-nav-link">experience</a>
+      <a href="index.html#portfolio" class="mobile-nav-link">portfolio</a>
+      <a href="index.html#skills" class="mobile-nav-link">skills</a>
+      <a href="blog.html" class="mobile-nav-link">blog</a>
+      <a href="index.html#contact" class="mobile-nav-link">contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="blog-hero">
+      <div class="container blog-narrow">
+        <a href="index.html" class="back-link">← Back to Portfolio</a>
+        <span class="section-label">BLOG &amp; NOTES</span>
+        <h1 class="blog-page-title">Thoughts on building, hackathons &amp; AI web products.</h1>
+        <p class="blog-page-subtitle">
+          Notes from participating in 8–9 hackathons, ideathons, and expos, plus lessons from shipping MindSphere, TruthLens, HomeEase, and CloudTask.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-tinted">
+      <div class="container blog-narrow">
+        <div class="blog-filter-bar" role="tablist" aria-label="Filter articles">
+          <button type="button" class="filter-tab active" data-blog-filter="all" role="tab" aria-selected="true">All Posts (3)</button>
+          <button type="button" class="filter-tab" data-blog-filter="hackathons" role="tab" aria-selected="false">Hackathons</button>
+          <button type="button" class="filter-tab" data-blog-filter="ai" role="tab" aria-selected="false">AI &amp; Web</button>
+          <button type="button" class="filter-tab" data-blog-filter="wellness" role="tab" aria-selected="false">Data &amp; Wellness</button>
+        </div>
+
+        <div class="editorial-feed">
+          <article class="editorial-post" id="post-hackathons" data-blog-cat="hackathons">
+            <div class="blog-card-meta">
+              <span class="blog-category">Hackathons</span>
+              <span>4 min read</span>
+            </div>
+            <h2>What 8–9 Hackathons Taught Me About Shipping Under Pressure</h2>
+            <p>
+              Participating in around 8 to 9 hackathons, ideathons, and expos — spanning fast 8-hour sprints and overnight 24-hour builds like Smart India Hackathon (college-level round), BTI Ideathon, and the Google Solution Challenge — completely changed how I approach software development.
+            </p>
+            <p>
+              In an 8-hour or 24-hour hackathon, time forces clarity. Picking one core user problem and trimming everything that does not serve the live demo makes the difference between an unfinished concept and a working product.
+            </p>
+            <button class="btn btn-secondary btn-sm" data-open-article="hackathons">Open Full Reader View</button>
+          </article>
+
+          <article class="editorial-post" id="post-ai" data-blog-cat="ai">
+            <div class="blog-card-meta">
+              <span class="blog-category">AI &amp; Web</span>
+              <span>3 min read</span>
+            </div>
+            <h2>Integrating AI into Practical Web Apps: TruthLens &amp; HomeEase</h2>
+            <p>
+              With both TruthLens and HomeEase, the goal was to move past plain chat boxes and embed AI directly into structured user workflows — media authenticity verification with PDF reports in TruthLens, and household problem diagnosis paired with provider discovery in HomeEase.
+            </p>
+            <button class="btn btn-secondary btn-sm" data-open-article="ai-products">Open Full Reader View</button>
+          </article>
+
+          <article class="editorial-post" id="post-burnout" data-blog-cat="wellness">
+            <div class="blog-card-meta">
+              <span class="blog-category">Data &amp; Wellness</span>
+              <span>3 min read</span>
+            </div>
+            <h2>Designing MindSphere for Students, Employees &amp; Seniors</h2>
+            <p>
+              Mental wellness looks different across life stages. Combining React.js, Express.js, and Supabase with Python data analysis (Pandas, NumPy, and Scikit-learn in Google Colab) helped translate stress signals into personalized recovery intervals.
+            </p>
+            <button class="btn btn-secondary btn-sm" data-open-article="burnout-data">Open Full Reader View</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Ramanagouda B</p>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html#about">about</a>
+        <a href="index.html#experience">experience</a>
+        <a href="index.html#portfolio">portfolio</a>
+        <a href="index.html#skills">skills</a>
+        <a href="blog.html">blog</a>
+        <a href="index.html#contact">contact</a>
+      </nav>
+      <a href="#top" class="back-to-top" aria-label="Back to top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
